@@ -30,11 +30,22 @@ def register(payload: UserCreate, session: Session = Depends(get_session)):
         # Hash password
         password_hash = get_password_hash(payload.password)
         
+        # Generate unique username (use email prefix + random suffix if needed)
+        base_username = payload.name or payload.email.split('@')[0]
+        username = base_username
+        counter = 1
+        # Check if username already exists and make it unique
+        while session.exec(select(User).where(User.username == username)).first():
+            username = f"{base_username}{counter}"
+            counter += 1
+        
         user = User(
-            name=payload.name,
+            name=payload.name or payload.email.split('@')[0],  # Use name or derive from email
             email=payload.email,
             password_hash=password_hash,
-            role="student"
+            hashed_password=password_hash,  # Set both for old schema compatibility
+            role="student",
+            username=username  # Set unique username for old schema compatibility
         )
 
         session.add(user)
@@ -62,23 +73,55 @@ def register(payload: UserCreate, session: Session = Depends(get_session)):
 
 @router.post("/login", response_model=Token)
 def login(payload: LoginRequest, session: Session = Depends(get_session)):
-    user = session.exec(select(User).where(User.email == payload.email)).first()
+    try:
+        user = session.exec(select(User).where(User.email == payload.email)).first()
 
-    if not user or not verify_password(payload.password, user.password_hash):
-        raise HTTPException(
-            status_code=status.HTTP_401_UNAUTHORIZED,
-            detail="Invalid email or password",
-            headers={"WWW-Authenticate": "Bearer"},
+        if not user:
+            raise HTTPException(
+                status_code=status.HTTP_401_UNAUTHORIZED,
+                detail="Invalid email or password",
+                headers={"WWW-Authenticate": "Bearer"},
+            )
+
+        # Handle both old schema (hashed_password) and new schema (password_hash)
+        password_hash = None
+        if hasattr(user, 'password_hash') and user.password_hash:
+            password_hash = user.password_hash
+        elif hasattr(user, 'hashed_password') and user.hashed_password:
+            password_hash = user.hashed_password
+        
+        if not password_hash:
+            raise HTTPException(
+                status_code=status.HTTP_401_UNAUTHORIZED,
+                detail="Invalid email or password",
+                headers={"WWW-Authenticate": "Bearer"},
+            )
+
+        if not verify_password(payload.password, password_hash):
+            raise HTTPException(
+                status_code=status.HTTP_401_UNAUTHORIZED,
+                detail="Invalid email or password",
+                headers={"WWW-Authenticate": "Bearer"},
+            )
+
+        access_token = create_access_token(str(user.id))
+        refresh_token = create_refresh_token(str(user.id))
+
+        return Token(
+            access_token=access_token,
+            refresh_token=refresh_token,
+            token_type="bearer"
         )
-
-    access_token = create_access_token(str(user.id))
-    refresh_token = create_refresh_token(str(user.id))
-
-    return Token(
-        access_token=access_token,
-        refresh_token=refresh_token,
-        token_type="bearer"
-    )
+    except HTTPException:
+        raise
+    except Exception as e:
+        print(f"Login error: {e}")
+        import traceback
+        traceback.print_exc()
+        raise HTTPException(
+            status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,
+            detail=f"Login failed: {str(e)}"
+        )
 
 
 @router.get("/me", response_model=UserRead)

@@ -6,11 +6,14 @@ from sqlalchemy import DateTime
 
 class User(SQLModel, table=True):
     id: Optional[int] = Field(default=None, primary_key=True)
-    name: str
+    name: Optional[str] = None  # Made optional for old users
     email: str = Field(index=True, unique=True)
-    password_hash: str
+    password_hash: Optional[str] = None  # New schema
     role: str = Field(default="student")  # student, admin
     created_at: datetime = Field(default_factory=datetime.utcnow, sa_column=Column(DateTime(timezone=True)))
+    # Legacy fields for old database schema
+    username: Optional[str] = Field(default=None)
+    hashed_password: Optional[str] = Field(default=None)  # Old schema password hash
 
 class LibraryDocs(SQLModel, table=True):
     id: Optional[int] = Field(default=None, primary_key=True)

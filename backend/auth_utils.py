@@ -9,7 +9,7 @@ import bcrypt
 # ------------------------------
 
 pwd_context = CryptContext(
-    schemes=["bcrypt"],
+    schemes=["bcrypt", "pbkdf2_sha256", "django_pbkdf2_sha256"],  # Support multiple hash formats
     deprecated="auto"
 )
 
@@ -34,10 +34,21 @@ def verify_password_direct(plain_password: str, hashed_password: str) -> bool:
 
 def verify_password(plain_password: str, hashed_password: str):
     try:
+        # Try passlib first (handles multiple hash formats including pbkdf2)
         return pwd_context.verify(plain_password, hashed_password)
-    except (AttributeError, ValueError, Exception):
+    except (AttributeError, ValueError, Exception) as e:
         # Fallback to direct bcrypt if passlib has issues
-        return verify_password_direct(plain_password, hashed_password)
+        try:
+            # Only try bcrypt if it looks like a bcrypt hash
+            if hashed_password.startswith('$2b$') or hashed_password.startswith('$2a$'):
+                return verify_password_direct(plain_password, hashed_password)
+            else:
+                # For other formats (like pbkdf2), try passlib again with different context
+                print(f"Password hash format not recognized: {hashed_password[:20]}...")
+                return False
+        except Exception:
+            print(f"Password verification error: {e}")
+            return False
 
 
 def get_password_hash(password: str):

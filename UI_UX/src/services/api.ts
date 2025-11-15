@@ -40,10 +40,14 @@ class ApiClient {
     }
 
     try {
+      console.log('[API] Making request to:', url);
       const response = await fetch(url, {
         ...options,
         headers,
+        mode: 'cors', // Explicitly set CORS mode
       });
+
+      console.log('[API] Response status:', response.status);
 
       if (response.status === 401) {
         // Try to refresh token
@@ -54,6 +58,7 @@ class ApiClient {
           const retryResponse = await fetch(url, {
             ...options,
             headers,
+            mode: 'cors',
           });
           if (retryResponse.ok) {
             return { data: await retryResponse.json() };
@@ -75,7 +80,13 @@ class ApiClient {
       const data = await response.json();
       return { data };
     } catch (error) {
-      return { error: error instanceof Error ? error.message : 'Network error' };
+      console.error('[API] Request error:', error);
+      const errorMessage = error instanceof Error ? error.message : 'Network error';
+      // Provide more helpful error messages
+      if (errorMessage.includes('Failed to fetch') || errorMessage.includes('NetworkError')) {
+        return { error: 'Cannot connect to server. Please make sure the backend is running on http://localhost:8000' };
+      }
+      return { error: errorMessage };
     }
   }
 
