@@ -1,0 +1,108 @@
+
+> Medical Education App Prototype@0.1.0 dev
+> ./node_modules/.bin/vite
+
+
+  VITE v7.2.2  ready in 286 ms
+
+  ➜  Local:   http://localhost:3000/
+  ➜  Network: use --host to expose
+10:28:03 AM [vite] (client) hmr update /src/index.css
+10:28:06 AM [vite] (client) hmr update /src/context/AuthContext.tsx, /src/components/Dashboard.tsx, /src/components/DigitalLibrary.tsx, /src/components/ChatPage.tsx, /src/components/CaseGenerator.tsx, /src/components/AnatomyPage.tsx, /src/App.tsx, /src/components/DrugInteractions.tsx, /src/components/AssessmentPage.tsx
+10:28:07 AM [vite] (client) hmr invalidate /src/context/AuthContext.tsx Could not Fast Refresh ("useAuth" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react-swc#consistent-components-exports
+10:28:07 AM [vite] (client) hmr update /src/App.tsx, /src/components/LoginPage.tsx
+10:28:07 AM [vite] (client) hmr update /src/context/AuthContext.tsx, /src/components/Dashboard.tsx, /src/components/DigitalLibrary.tsx, /src/components/ChatPage.tsx, /src/components/CaseGenerator.tsx, /src/components/AnatomyPage.tsx, /src/App.tsx, /src/components/DrugInteractions.tsx, /src/components/AssessmentPage.tsx
+10:28:07 AM [vite] (client) hmr invalidate /src/context/AuthContext.tsx Could not Fast Refresh ("useAuth" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react-swc#consistent-components-exports
+10:28:07 AM [vite] (client) hmr update /src/App.tsx, /src/components/LoginPage.tsx
+10:29:12 AM [vite] (client) hmr update /src/components/AnatomyPage.tsx
+10:29:24 AM [vite] (client) hmr update /src/components/AnatomyPage.tsx
+10:29:24 AM [vite] (client) hmr update /src/components/AnatomyPage.tsx
+10:33:20 AM [vite] (client) hmr update /src/components/AnatomyClinicalModels.tsx
+10:33:20 AM [vite] (client) hmr update /src/components/AnatomyClinicalModels.tsx
+10:33:20 AM [vite] (client) hmr update /src/components/AnatomyPage.tsx
+10:33:20 AM [vite] (client) hmr update /src/context/AuthContext.tsx, /src/components/Dashboard.tsx, /src/components/DigitalLibrary.tsx, /src/components/ChatPage.tsx, /src/components/CaseGenerator.tsx, /src/components/AnatomyPage.tsx, /src/App.tsx, /src/components/DrugInteractions.tsx, /src/components/AssessmentPage.tsx, /src/components/AnatomyClinicalModels.tsx
+10:33:20 AM [vite] (client) hmr update /src/index.css
+10:33:20 AM [vite] (client) hmr update /src/index.css
+10:33:20 AM [vite] (client) hmr invalidate /src/context/AuthContext.tsx Could not Fast Refresh ("useAuth" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react-swc#consistent-components-exports
+10:33:20 AM [vite] (client) hmr update /src/App.tsx, /src/components/LoginPage.tsx
+10:38:06 AM [vite] (client) hmr update /src/components/AnatomyPage.tsx
+10:38:07 AM [vite] (client) hmr update /src/components/AnatomyPage.tsx
+10:38:12 AM [vite] (client) hmr update /src/components/AnatomyPage.tsx
+10:38:12 AM [vite] (client) hmr update /src/components/AnatomyPage.tsx
+10:38:21 AM [vite] (client) hmr update /src/components/AnatomyPage.tsx
+10:38:39 AM [vite] (client) hmr update /src/components/Sidebar.tsx
+10:38:48 AM [vite] (client) hmr update /src/components/Sidebar.tsx
+10:38:48 AM [vite] (client) hmr update /src/components/Sidebar.tsx
+10:38:53 AM [vite] (client) hmr update /src/components/Sidebar.tsx
+10:38:53 AM [vite] (client) hmr update /src/components/Sidebar.tsx
+10:39:21 AM [vite] (client) hmr update /src/App.tsx
+10:39:33 AM [vite] (client) hmr update /src/components/Dashboard.tsx
+10:39:33 AM [vite] (client) hmr update /src/components/Dashboard.tsx
+10:39:53 AM [vite] (client) hmr update /src/App.tsx
+10:40:00 AM [vite] (client) hmr update /src/components/Dashboard.tsx
+10:40:00 AM [vite] (client) hmr update /src/components/Dashboard.tsx
+10:40:09 AM [vite] (client) hmr update /src/components/Dashboard.tsx
+10:40:10 AM [vite] (client) hmr update /src/components/Dashboard.tsx
+10:40:17 AM [vite] (client) hmr update /src/components/AnatomyPage.tsx
+10:40:17 AM [vite] (client) hmr update /src/components/AnatomyPage.tsx
+10:40:27 AM [vite] (client) hmr update /src/components/AnatomyPage.tsx
+10:40:27 AM [vite] (client) hmr update /src/components/AnatomyPage.tsx
+10:40:43 AM [vite] (client) hmr update /src/components/CaseGenerator.tsx
+10:40:54 AM [vite] (client) hmr update /src/components/CaseGenerator.tsx
+10:40:54 AM [vite] (client) hmr update /src/components/CaseGenerator.tsx
+10:41:00 AM [vite] (client) hmr update /src/components/ChatPage.tsx
+10:41:00 AM [vite] (client) hmr update /src/components/ChatPage.tsx
+10:41:09 AM [vite] (client) hmr update /src/components/ChatPage.tsx
+10:41:09 AM [vite] (client) hmr update /src/components/ChatPage.tsx
+10:41:14 AM [vite] (client) hmr update /src/components/DrugInteractions.tsx
+10:41:14 AM [vite] (client) hmr update /src/components/DrugInteractions.tsx
+10:41:22 AM [vite] (client) hmr update /src/components/DrugInteractions.tsx
+10:41:22 AM [vite] (client) hmr update /src/components/DrugInteractions.tsx
+10:41:31 AM [vite] (client) hmr update /src/components/DigitalLibrary.tsx
+10:41:31 AM [vite] (client) hmr update /src/components/DigitalLibrary.tsx
+10:41:46 AM [vite] (client) hmr update /src/components/DigitalLibrary.tsx
+10:41:52 AM [vite] (client) hmr update /src/components/FeedbackPage.tsx
+10:41:52 AM [vite] (client) hmr update /src/components/FeedbackPage.tsx
+10:41:58 AM [vite] (client) hmr update /src/components/FeedbackPage.tsx
+10:42:09 AM [vite] (client) hmr update /src/components/ProfilePage.tsx
+10:42:16 AM [vite] (client) hmr update /src/components/ProfilePage.tsx
+10:42:16 AM [vite] (client) hmr update /src/components/ProfilePage.tsx
+10:42:24 AM [vite] (client) hmr update /src/components/AssessmentPage.tsx
+10:42:24 AM [vite] (client) hmr update /src/components/AssessmentPage.tsx
+10:42:34 AM [vite] (client) hmr update /src/components/AssessmentPage.tsx
+10:42:34 AM [vite] (client) hmr update /src/components/AssessmentPage.tsx
+10:43:27 AM [vite] (client) hmr update /src/components/Dashboard.tsx
+10:43:34 AM [vite] (client) hmr update /src/components/Dashboard.tsx
+10:44:01 AM [vite] (client) hmr update /src/components/MobileNavigation.tsx
+10:45:37 AM [vite] (client) hmr update /src/components/SectionNavigation.tsx
+10:45:58 AM [vite] (client) hmr update /src/components/FeedbackPage.tsx
+10:46:18 AM [vite] (client) hmr update /src/components/ChatPage.tsx
+10:46:38 AM [vite] (client) hmr update /src/components/ChatPage.tsx
+10:46:58 AM [vite] (client) hmr update /src/components/ChatPage.tsx
+10:47:24 AM [vite] (client) hmr update /src/components/SectionNavigation.tsx
+10:47:24 AM [vite] (client) hmr update /src/components/SectionNavigation.tsx
+10:47:24 AM [vite] (client) hmr update /src/components/AnatomyPage.tsx
+10:47:24 AM [vite] (client) hmr update /src/components/MobileNavigation.tsx
+10:47:24 AM [vite] (client) hmr update /src/components/Sidebar.tsx
+10:47:24 AM [vite] (client) hmr update /src/components/Dashboard.tsx
+10:47:24 AM [vite] (client) hmr update /src/App.tsx
+10:47:24 AM [vite] (client) hmr update /src/components/ChatPage.tsx
+10:47:24 AM [vite] (client) hmr update /src/components/CaseGenerator.tsx
+10:47:24 AM [vite] (client) hmr update /src/components/FeedbackPage.tsx
+10:47:24 AM [vite] (client) hmr update /src/components/DigitalLibrary.tsx
+10:47:24 AM [vite] (client) hmr update /src/components/DrugInteractions.tsx
+10:47:24 AM [vite] (client) hmr update /src/components/ProfilePage.tsx
+10:47:24 AM [vite] (client) hmr update /src/components/AssessmentPage.tsx
+10:47:24 AM [vite] (client) hmr update /src/components/AnatomyPage.tsx
+10:47:24 AM [vite] (client) hmr update /src/components/MobileNavigation.tsx
+10:47:24 AM [vite] (client) hmr update /src/components/Dashboard.tsx
+10:47:24 AM [vite] (client) hmr update /src/components/Sidebar.tsx
+10:47:24 AM [vite] (client) hmr update /src/App.tsx
+10:47:24 AM [vite] (client) hmr update /src/components/ChatPage.tsx
+10:47:24 AM [vite] (client) hmr update /src/components/CaseGenerator.tsx
+10:47:24 AM [vite] (client) hmr update /src/components/FeedbackPage.tsx
+10:47:24 AM [vite] (client) hmr update /src/components/DigitalLibrary.tsx
+10:47:24 AM [vite] (client) hmr update /src/components/ProfilePage.tsx
+10:47:24 AM [vite] (client) hmr update /src/components/AssessmentPage.tsx
+10:47:24 AM [vite] (client) hmr update /src/components/DrugInteractions.tsx
+11:31:45 AM [vite] (client) hmr update /src/components/DrugInteractions.tsx

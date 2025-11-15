@@ -1,0 +1,275 @@
+INFO:     Will watch for changes in these directories: ['/Users/ammar/Desktop/ALL PROJECTS/meduuu/backend']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [1477] using WatchFiles
+INFO:     Started server process [1489]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+✔ Environment variables loaded from /Users/ammar/Desktop/ALL PROJECTS/meduuu/backend/.env
+✔ Database tables created
+✔ Quiz seeded successfully
+INFO:     127.0.0.1:60424 - "OPTIONS /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60424 - "GET /api/auth/me HTTP/1.1" 200 OK
+(trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/Users/ammar/Desktop/ALL PROJECTS/meduuu/backend/venv/lib/python3.13/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+INFO:     127.0.0.1:60426 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60426 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60426 - "GET /api/dashboard/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60426 - "GET /chat/random-patient HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60431 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60437 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60442 - "POST /api/ai/generate-case HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60442 - "OPTIONS /api/cases/15/assessments/generate HTTP/1.1" 200 OK
+[ASSESSMENT] Starting assessment generation for case_id=15, user_id=5
+[ASSESSMENT] Case found: Acute Onset Right-Sided Weakness
+[ASSESSMENT] API key retrieved: AIzaSyBSegtXFU3id9bx...
+[ASSESSMENT] Calling Gemini API: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent
+[ASSESSMENT] Model: gemini-2.0-flash
+[ASSESSMENT] Prompt length: 4355 characters
+[ASSESSMENT] Sending request to Gemini API...
+[ASSESSMENT] Gemini API response status: 200
+[ASSESSMENT] Response keys: ['candidates', 'usageMetadata', 'modelVersion', 'responseId']
+[ASSESSMENT] Received content length: 3350 characters
+[ASSESSMENT] Parsed JSON successfully. Keys: ['questions', 'metadata']
+[ASSESSMENT] Found 7 questions
+[ASSESSMENT] Assessment saved with ID: 6
+INFO:     127.0.0.1:60442 - "POST /api/cases/15/assessments/generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60453 - "OPTIONS /api/cases/15/assessments/6/submit HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60453 - "POST /api/cases/15/assessments/6/submit HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60458 - "GET /api/dashboard/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60460 - "GET /api/dashboard/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60460 - "GET /chat/random-patient HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60465 - "GET /api/models/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60467 - "POST /api/user/active-time HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:60473 - "POST /api/user/active-time HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:60496 - "OPTIONS /api/user/active-time HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60496 - "POST /api/user/active-time HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:60559 - "OPTIONS /api/dashboard/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60559 - "GET /api/dashboard/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60561 - "GET /api/dashboard/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60564 - "OPTIONS /api/ai/generate-case HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60564 - "POST /api/ai/generate-case HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60573 - "POST /api/ai/generate-case HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60591 - "OPTIONS /api/cases/17/assessments/generate HTTP/1.1" 200 OK
+[ASSESSMENT] Starting assessment generation for case_id=17, user_id=5
+[ASSESSMENT] Case found: Acute Decompensated Heart Failure
+[ASSESSMENT] API key retrieved: AIzaSyBSegtXFU3id9bx...
+[ASSESSMENT] Calling Gemini API: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent
+[ASSESSMENT] Model: gemini-2.0-flash
+[ASSESSMENT] Prompt length: 4218 characters
+[ASSESSMENT] Sending request to Gemini API...
+[ASSESSMENT] Gemini API response status: 200
+[ASSESSMENT] Response keys: ['candidates', 'usageMetadata', 'modelVersion', 'responseId']
+[ASSESSMENT] Received content length: 3668 characters
+[ASSESSMENT] Parsed JSON successfully. Keys: ['questions', 'metadata']
+[ASSESSMENT] Found 7 questions
+[ASSESSMENT] Assessment saved with ID: 7
+INFO:     127.0.0.1:60591 - "POST /api/cases/17/assessments/generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60591 - "OPTIONS /api/user/active-time HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60591 - "POST /api/user/active-time HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:60595 - "OPTIONS /api/cases/17/assessments/7/submit HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60595 - "POST /api/cases/17/assessments/7/submit HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60602 - "GET /api/dashboard/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60605 - "OPTIONS /chat/random-patient HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60605 - "GET /chat/random-patient HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60608 - "OPTIONS /api/ai/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60608 - "POST /api/ai/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60608 - "GET /chat/random-patient HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60621 - "POST /api/ai/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60627 - "OPTIONS /api/models/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60627 - "GET /api/models/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60629 - "OPTIONS /api/drugs/search?query=paracetamol HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60629 - "GET /api/drugs/search?query=paracetamol HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60632 - "OPTIONS /api/drugs/search?query=azithromycin HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60632 - "GET /api/drugs/search?query=azithromycin HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60638 - "OPTIONS /api/drugs/check?drug1=Paracetamol&drug2=Azithromycin HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60638 - "GET /api/drugs/check?drug1=Paracetamol&drug2=Azithromycin HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60656 - "OPTIONS /api/drugs/check?drug1=Aspirin&drug2=Omeprazole HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60656 - "GET /api/drugs/check?drug1=Aspirin&drug2=Omeprazole HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60658 - "OPTIONS /api/library?skip=0&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60658 - "GET /api/library?skip=0&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60669 - "GET /api/models/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60669 - "GET /api/library?skip=0&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60674 - "GET /api/models/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60711 - "OPTIONS /api/dashboard/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60711 - "GET /api/dashboard/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60711 - "OPTIONS /chat/random-patient HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60711 - "GET /chat/random-patient HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60713 - "GET /chat/random-patient HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60713 - "GET /api/models/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60723 - "GET /chat/random-patient HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60725 - "GET /api/models/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60725 - "GET /chat/random-patient HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60727 - "GET /api/models/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60740 - "GET /api/library?skip=0&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60748 - "OPTIONS /api/models/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60748 - "GET /api/models/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60794 - "GET /api/dashboard/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60812 - "GET /api/dashboard/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60816 - "OPTIONS /api/user/active-time HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60816 - "POST /api/user/active-time HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:60818 - "OPTIONS /api/ai/generate-case HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60818 - "POST /api/ai/generate-case HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60892 - "OPTIONS /api/cases/18/assessments/generate HTTP/1.1" 200 OK
+[ASSESSMENT] Starting assessment generation for case_id=18, user_id=5
+[ASSESSMENT] Case found: A 24-Year-Old Female with Abdominal Pain and Diarrhea
+[ASSESSMENT] API key retrieved: AIzaSyBSegtXFU3id9bx...
+[ASSESSMENT] Calling Gemini API: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent
+[ASSESSMENT] Model: gemini-2.0-flash
+[ASSESSMENT] Prompt length: 3782 characters
+[ASSESSMENT] Sending request to Gemini API...
+[ASSESSMENT] Gemini API response status: 200
+[ASSESSMENT] Response keys: ['candidates', 'usageMetadata', 'modelVersion', 'responseId']
+[ASSESSMENT] Received content length: 3688 characters
+[ASSESSMENT] Parsed JSON successfully. Keys: ['questions', 'metadata']
+[ASSESSMENT] Found 7 questions
+[ASSESSMENT] Assessment saved with ID: 8
+INFO:     127.0.0.1:60892 - "POST /api/cases/18/assessments/generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60904 - "GET /chat/random-patient HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60906 - "OPTIONS /api/ai/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60906 - "POST /api/ai/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60906 - "GET /chat/random-patient HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60987 - "POST /api/user/active-time HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:60997 - "POST /api/user/active-time HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:61025 - "GET /api/models/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61048 - "OPTIONS /api/drugs/search?query=azithromycin HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61048 - "GET /api/drugs/search?query=azithromycin HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61060 - "OPTIONS /api/drugs/search?query=paracetamol HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61060 - "GET /api/drugs/search?query=paracetamol HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61060 - "OPTIONS /api/drugs/check?drug1=Azithromycin&drug2=Paracetamol HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61060 - "GET /api/drugs/check?drug1=Azithromycin&drug2=Paracetamol HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61081 - "OPTIONS /api/drugs/check?drug1=Aspirin&drug2=Omeprazole HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61081 - "GET /api/drugs/check?drug1=Aspirin&drug2=Omeprazole HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61091 - "OPTIONS /api/library?skip=0&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61091 - "GET /api/library?skip=0&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61123 - "POST /api/user/active-time HTTP/1.1" 422 Unprocessable Content
+WARNING:  WatchFiles detected changes in 'routers/anatomy_sketchfab.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1489]
+WARNING:  WatchFiles detected changes in 'routers/anatomy_sketchfab.py'. Reloading...
+INFO:     Started server process [28054]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'main.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [28054]
+✔ Environment variables loaded from /Users/ammar/Desktop/ALL PROJECTS/meduuu/backend/.env
+✔ Database tables created
+✔ Quiz seeded successfully
+INFO:     Started server process [28166]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'main.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [28166]
+✔ Environment variables loaded from /Users/ammar/Desktop/ALL PROJECTS/meduuu/backend/.env
+✔ Database tables created
+✔ Quiz seeded successfully
+INFO:     Started server process [28218]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+✔ Environment variables loaded from /Users/ammar/Desktop/ALL PROJECTS/meduuu/backend/.env
+✔ Database tables created
+✔ Quiz seeded successfully
+INFO:     127.0.0.1:61347 - "OPTIONS /api/user/active-time HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61349 - "OPTIONS /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61349 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61347 - "POST /api/user/active-time HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:61358 - "POST /api/user/active-time HTTP/1.1" 422 Unprocessable Content
+WARNING:  WatchFiles detected changes in 'routers/anatomy_sketchfab.py', 'main.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [28218]
+INFO:     Started server process [32815]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+✔ Environment variables loaded from /Users/ammar/Desktop/ALL PROJECTS/meduuu/backend/.env
+✔ Database tables created
+✔ Quiz seeded successfully
+INFO:     127.0.0.1:61494 - "POST /api/user/active-time HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:61496 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61581 - "POST /api/user/active-time HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:61795 - "OPTIONS /api/user/active-time HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61795 - "POST /api/user/active-time HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:61822 - "POST /api/user/active-time HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:61878 - "POST /api/user/active-time HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:62385 - "POST /api/user/active-time HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:62432 - "POST /api/user/active-time HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:62863 - "OPTIONS /api/user/active-time HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62863 - "POST /api/user/active-time HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:62867 - "OPTIONS /api/ai/generate-case HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62867 - "POST /api/ai/generate-case HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62878 - "OPTIONS /api/cases/19/assessments/generate HTTP/1.1" 200 OK
+[ASSESSMENT] Starting assessment generation for case_id=19, user_id=5
+[ASSESSMENT] Case found: A 55-Year-Old Male with Chronic Abdominal Pain and Weight Loss
+[ASSESSMENT] API key retrieved: AIzaSyBSegtXFU3id9bx...
+[ASSESSMENT] Calling Gemini API: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent
+[ASSESSMENT] Model: gemini-2.0-flash
+[ASSESSMENT] Prompt length: 4572 characters
+[ASSESSMENT] Sending request to Gemini API...
+[ASSESSMENT] Gemini API response status: 200
+[ASSESSMENT] Response keys: ['candidates', 'usageMetadata', 'modelVersion', 'responseId']
+[ASSESSMENT] Received content length: 3348 characters
+[ASSESSMENT] Parsed JSON successfully. Keys: ['questions', 'metadata']
+[ASSESSMENT] Found 7 questions
+[ASSESSMENT] Assessment saved with ID: 9
+INFO:     127.0.0.1:62878 - "POST /api/cases/19/assessments/generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62881 - "OPTIONS /api/cases/19/assessments/9/submit HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62881 - "POST /api/cases/19/assessments/9/submit HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62891 - "OPTIONS /chat/random-patient HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62891 - "GET /chat/random-patient HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62893 - "OPTIONS /api/models/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62893 - "GET /api/models/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62895 - "OPTIONS /api/anatomy/sketchfab-models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62895 - "GET /api/anatomy/sketchfab-models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62895 - "GET /api/models/asset/heart.glb HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62901 - "POST /api/user/active-time HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:62910 - "OPTIONS /api/drugs/search?query=paracetamol HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62910 - "GET /api/drugs/search?query=paracetamol HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62919 - "OPTIONS /api/drugs/check?drug1=Aspirin&drug2=Paracetamol HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62919 - "GET /api/drugs/check?drug1=Aspirin&drug2=Paracetamol HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62927 - "OPTIONS /api/user/active-time HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62929 - "OPTIONS /api/library?skip=0&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62929 - "POST /api/user/active-time HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:62927 - "GET /api/library?skip=0&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62934 - "POST /api/user/active-time HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:62950 - "OPTIONS /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62950 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62950 - "GET /api/library?skip=0&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62960 - "GET /chat/random-patient HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62960 - "GET /api/models/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62960 - "GET /api/anatomy/sketchfab-models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62960 - "GET /api/library?skip=0&limit=20 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62962 - "GET /chat/random-patient HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62962 - "GET /api/models/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62962 - "GET /api/anatomy/sketchfab-models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62969 - "POST /api/user/active-time HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:63412 - "OPTIONS /api/models/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63412 - "GET /api/models/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63412 - "OPTIONS /api/anatomy/sketchfab-models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63412 - "GET /api/anatomy/sketchfab-models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63543 - "GET /api/models/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63543 - "GET /api/anatomy/sketchfab-models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63625 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63625 - "GET /api/models/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63627 - "GET /api/anatomy/sketchfab-models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63637 - "OPTIONS /api/user/active-time HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63637 - "POST /api/user/active-time HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:63651 - "POST /api/user/active-time HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:63696 - "POST /api/user/active-time HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:63709 - "POST /api/user/active-time HTTP/1.1" 422 Unprocessable Content
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [32815]
+INFO:     Stopping reloader process [1477]
